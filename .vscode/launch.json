@@ -5,20 +5,20 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Debug executable 'macroquad-template'",
+      "name": "Debug executable 'ggez-template'",
       "type": "lldb",
       "request": "launch",
       "cargo": {
-        "args": ["run", "--bin=macroquad-template"]
+        "args": ["run", "--bin=ggez-template"]
       },
       "args": []
     },
     {
-      "name": "Debug unit tests in executable 'macroquad-template'",
+      "name": "Debug unit tests in executable 'ggez-template'",
       "type": "lldb",
       "request": "launch",
       "cargo": {
-        "args": ["test", "--bin=macroquad-template"]
+        "args": ["test", "--bin=ggez-template"]
       }
     }
   ],
