@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "rust-lang.rust-analyzer",
+    "tamasfe.even-better-toml",
+    "rubbersheep.gi",
+    "streetsidesoftware.code-spell-checker",
+    "vadimcn.vscode-lldb",
+    "esbenp.prettier-vscode"
+  ]
+}
