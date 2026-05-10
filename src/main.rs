@@ -1,8 +1,12 @@
-use ggez::*;
+use ggez::{
+    Context, ContextBuilder, GameResult,
+    conf::Conf,
+    event::{self, EventHandler},
+};
 
 struct State;
 
-impl event::EventHandler for State {
+impl EventHandler for State {
     fn update(&mut self, _ctx: &mut Context) -> GameResult {
         Ok(())
     }
@@ -13,14 +17,14 @@ impl event::EventHandler for State {
 }
 
 pub fn main() {
-    let state = State;
-
-    let conf = conf::Conf::new();
+    let conf = Conf::new();
 
     let (ctx, event_loop) = ContextBuilder::new("game_id", "author")
         .default_conf(conf)
         .build()
         .unwrap();
+
+    let state = State;
 
     event::run(ctx, event_loop, state);
 }
